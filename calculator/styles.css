@@ -124,6 +124,11 @@ form,
   gap: 0.3rem;
 }
 
+.unit-price {
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
 label {
   font-weight: 650;
 }
@@ -152,6 +157,16 @@ button {
 
 button:hover {
   background: var(--accent-hover);
+}
+
+.order-error {
+  color: var(--accent-hover);
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.order-error:not(:empty) {
+  margin-top: 0.4rem;
 }
 
 :focus-visible {
@@ -184,6 +199,10 @@ button:hover {
 
 #message {
   color: var(--ink);
+}
+
+#message:empty {
+  display: none;
 }
 
 @media (max-width: 640px) {
