@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore the coffee menu, opening hours and location of Lantern Lane Coffee in Bendigo.">
+  <title>Lantern Lane Coffee | Bendigo</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="#top">Lantern Lane Coffee</a>
+    <nav aria-label="Main navigation">
+      <a href="#menu">Menu</a>
+      <a href="#visit">Visit</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Bendigo · Open daily</p>
+        <h1 id="hero-title">Your morning starts here.</h1>
+        <p>Small-batch coffee and fresh pastries, served just off Bendigo’s main streets.</p>
+        <a class="button" href="#menu">View the menu</a>
+      </div>
+      <img src="../assets/coffee-hero.jpg" width="2000" height="1333"
+        alt="Amber pendant lights over a café counter seen through the front window.">
+    </section>
+
+    <section id="menu" class="section" aria-labelledby="menu-title">
+      <div class="section-heading">
+        <h2 id="menu-title">Coffee menu</h2>
+        <p class="eyebrow">Made to order · AUD</p>
+      </div>
+      <div class="menu-grid">
+        <article class="menu-item">
+          <h3>House espresso</h3>
+          <p>A double shot with notes of dark chocolate and orange peel.</p>
+          <strong>$4.20</strong>
+        </article>
+        <article class="menu-item">
+          <h3>Flat white</h3>
+          <p>Our house espresso topped with silky steamed milk.</p>
+          <strong>$5.00</strong>
+        </article>
+        <article class="menu-item">
+          <h3>Batch brew</h3>
+          <p>A rotating single-origin filter, brewed fresh throughout the morning.</p>
+          <strong>$5.20</strong>
+        </article>
+        <article class="menu-item">
+          <h3>Iced latte</h3>
+          <p>A double shot poured over cold milk and ice.</p>
+          <strong>$6.20</strong>
+        </article>
+      </div>
+    </section>
+
+    <section id="visit" class="visit-band" aria-labelledby="visit-title">
+      <div class="section split">
+        <div>
+          <p class="eyebrow">Find us</p>
+          <h2 id="visit-title">Visit Lantern Lane</h2>
+          <address>
+            24 View Street<br>
+            Bendigo VIC 3550
+          </address>
+          <p><a href="https://www.google.com/maps/search/?api=1&amp;query=24+View+Street+Bendigo+VIC+3550">Open in Maps</a></p>
+        </div>
+        <div class="hours-panel">
+          <h3>Opening hours</h3>
+          <dl class="hours">
+            <dt>Monday–Friday</dt>
+            <dd>7:00 am–3:00 pm</dd>
+            <dt>Saturday</dt>
+            <dd>8:00 am–2:00 pm</dd>
+            <dt>Sunday</dt>
+            <dd>8:00 am–1:00 pm</dd>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact" aria-labelledby="contact-title">
+      <div>
+        <p class="eyebrow">Say hello</p>
+        <h2 id="contact-title">Contact</h2>
+        <p>Ask us about group visits or dietary options.</p>
+        <p><a href="mailto:hello@lanternlane.example">hello@lanternlane.example</a><br>
+          <a href="tel:+61370100000">(03) 7010 0000</a></p>
+      </div>
+      <form aria-label="Contact form" aria-describedby="form-note">
+        <div class="form-field">
+          <label for="name">Name</label>
+          <input type="text" id="name" autocomplete="name" required>
+        </div>
+        <div class="form-field">
+          <label for="email">Email</label>
+          <input type="email" id="email" autocomplete="email" required>
+        </div>
+        <div class="form-field">
+          <label for="message">Message</label>
+          <textarea id="message" rows="5" required></textarea>
+        </div>
+        <button class="button" type="submit">Submit message</button>
+        <p id="form-note" class="form-note">This practice form checks your entries locally.</p>
+        <p id="form-result" class="form-result" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 Lantern Lane Coffee. Fictional shop for CSE4IFU Lab 1.</p>
+  </footer>
+
+  <script>
+    const form = document.querySelector('#contact form');
+    const result = document.querySelector('#form-result');
+
+    form.addEventListener('submit', (event) => {
+      event.preventDefault();
+      result.textContent = 'Your message passed the practice form’s checks.';
+    });
+
+    form.addEventListener('input', () => {
+      result.textContent = '';
+    });
+  </script>
+</body>
+</html>
